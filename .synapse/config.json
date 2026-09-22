@@ -1,0 +1,9 @@
+{
+  "managed_by": "synapse",
+  "version": 1,
+  "project_id": "project-64fa4878fb",
+  "server_url": "http://127.0.0.1:5173",
+  "repository": "https://github.com/hoaivoke/hoaivoke.github.io",
+  "default_branch": "main",
+  "instructions_path": ".synapse/instructions.md"
+}
